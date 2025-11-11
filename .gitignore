@@ -1,0 +1,20 @@
+# Node & Hardhat 기본
+node_modules/
+artifacts/
+cache/
+coverage/
+
+# 환경 변수 및 비밀 키
+.env
+.env.*
+
+# Typescript / Vite 산출물
+*.tsbuildinfo
+dist/
+frontend/dist/
+frontend/node_modules/
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+

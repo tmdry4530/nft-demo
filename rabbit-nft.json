@@ -1,0 +1,9 @@
+{
+  "name": "Chamdom is rabbit",
+  "description": "참돔은 토끼띠",
+  "image": "ipfs://bafkreiarllwf7sn4fjih6pc47bjqozj76tzvroyx6hm5wsy7dz6vxnag5y",
+  "attributes": [
+    { "trait_type": "Chamdom", "value": "rabbit" },
+    { "trait_type": "Chamdom", "value": "rabbit" }
+  ]
+}
